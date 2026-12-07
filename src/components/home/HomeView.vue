@@ -14,6 +14,7 @@
       </div>
     </div>
   </section>
+  <!--
   <section class="hero">
     <div class="hero-body pt-3  pb-0">
       <div class="container is-max-widescreen">
@@ -26,6 +27,7 @@
     </div>
   </section>
   <hr>
+  -->
   <section class="hero">
     <div class="hero-body pb-3">
       <div class="container is-max-widescreen">
