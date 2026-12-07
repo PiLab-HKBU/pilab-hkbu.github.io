@@ -127,6 +127,17 @@ export const membersData = reactive({
                     location: "Hong Kong SAR, China",
                 },
                 {
+                    photo: "/img/members/YalongLuo.JPG",
+                    displayName: "Luo, Yalong",
+                    cnName: "羅亞龍先生",
+                    title: "Mr. ",
+                    position: "Ph.D. student<br>Department of Computer Science<br>Hong Kong Baptist University",
+                    interests: "Human-Computer Interaction, Mental well-being",
+                    contact: "csylluo@comp.hkbu.edu.hk",
+                    website: "",
+                    location: "Hong Kong SAR, China",
+                },
+                {
                     photo: "/img/members/Chujin_Hu.jpg",
                     displayName: "HU, Chujin",
                     cnName: "胡楚衿女士",
